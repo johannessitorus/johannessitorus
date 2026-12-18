@@ -8,7 +8,7 @@ D3 Information Technology | Institute of Technology Del
 
 Exploring software development, data, artificial intelligence, and emerging technologies.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-FAFAFA?style=for-the-badge&labelColor=242424&logo=vercel&logoColor=white)](https://johannessitorus.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-FAFAFA?style=for-the-badge&labelColor=242424&logo=vercel&logoColor=white)](https://johannessitorus.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-FAFAFA?style=for-the-badge&labelColor=242424&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/johannes-christian-pratama-sitorus-861986310/)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-FAFAFA?style=for-the-badge&labelColor=242424&logo=instagram&logoColor=white)](https://www.instagram.com/xhcrstj/)
 
