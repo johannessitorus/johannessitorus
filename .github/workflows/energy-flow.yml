@@ -1,0 +1,43 @@
+name: Generate contribution energy flow
+
+on:
+  schedule:
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/energy-flow.yml'
+      - 'scripts/generate_energy_flow.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-energy-flow
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate animated contribution SVG
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/generate_energy_flow.py \
+            --username "${{ github.repository_owner }}" \
+            --output dist/contribution-energy-flow.svg
+
+      - name: Publish SVG to output branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
+          keep_files: true

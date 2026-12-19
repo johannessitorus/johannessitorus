@@ -1,11 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101010,50:242424,100:404040&height=200&section=header&text=Johannes%20Christian%20Pratama%20Sitorus&fontSize=29&fontColor=FAFAFA&fontAlignY=37&desc=Information%20Technology%20Student%20%7C%20Software%20Development%20%7C%20AI%20%26%20Testing&descSize=13&descAlignY=58&animation=fadeIn" width="100%" alt="Johannes Christian Pratama Sitorus" />
+# Johannes Christian Pratama Sitorus
+
+**Information Technology Student · Software Development · AI & Testing**
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3200&pause=1100&color=A3A3A3&center=true&vCenter=true&width=760&lines=Learning+by+building+real-world+projects;Full-stack+development+%7C+Software+testing;Exploring+data%2C+AI%2C+and+automation" alt="Animated introduction" />
 
 <p>
-  <a href="https://johannessitorus.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-FAFAFA?style=for-the-badge&labelColor=242424&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://johannessitorus.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-Explore-FAFAFA?style=for-the-badge&labelColor=242424&logo=cloudflarepages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/johannes-christian-pratama-sitorus-861986310/"><img src="https://img.shields.io/badge/LinkedIn-Connect-FAFAFA?style=for-the-badge&labelColor=242424&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/xhcrstj/"><img src="https://img.shields.io/badge/Instagram-Follow-FAFAFA?style=for-the-badge&labelColor=242424&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
@@ -78,7 +80,7 @@ Mobile ordering, table reservations, payments, and administrative workflows in a
 
 `Flutter` `React` `Laravel` `Go` `Docker Compose`
 
-<a href="https://github.com/johannessitorus/proyek_akhir_II">Repository →</a> · <a href="https://johannessitorus.vercel.app/projects/cafe-management">Project details →</a>
+<a href="https://github.com/johannessitorus/proyek_akhir_II">Repository →</a> · <a href="https://johannessitorus.pages.dev/projects/cafe-management">Project details →</a>
 
 </td>
 <td width="50%" valign="top">
@@ -89,7 +91,7 @@ Mobile application for organization registration, events, announcements, and rol
 
 `Flutter` `Dart` `Laravel` `PHP`
 
-<a href="https://github.com/johannessitorus/UMKM">Repository →</a> · <a href="https://johannessitorus.vercel.app/projects/student-organization-management">Project details →</a>
+<a href="https://github.com/johannessitorus/UMKM">Repository →</a> · <a href="https://johannessitorus.pages.dev/projects/student-organization-management">Project details →</a>
 
 </td>
 </tr>
@@ -102,7 +104,7 @@ Academic project workflows covering title submissions, supervision, document rev
 
 `Laravel` `PHP` `Blade`
 
-<a href="https://github.com/johannessitorus/PA-1-SIPA">Repository →</a> · <a href="https://johannessitorus.vercel.app/projects/sipa-academic-management">Project details →</a>
+<a href="https://github.com/johannessitorus/PA-1-SIPA">Repository →</a> · <a href="https://johannessitorus.pages.dev/projects/sipa-academic-management">Project details →</a>
 
 </td>
 <td width="50%" valign="top">
@@ -137,7 +139,7 @@ A responsive, multi-page home for selected projects, technical skills, and profe
 
 `React` `Vite` `Tailwind CSS`
 
-<a href="https://johannessitorus.vercel.app/">Live website →</a>
+<a href="https://johannessitorus.pages.dev/">Live website →</a>
 
 </td>
 </tr>
@@ -158,9 +160,15 @@ A responsive, multi-page home for selected projects, technical skills, and profe
 
 <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=johannessitorus&theme=dark&hide_border=true&background=101010&ring=FAFAFA&fire=A3A3A3&currStreakLabel=FAFAFA&sideLabels=A3A3A3&dates=888888&stroke=242424" alt="GitHub contribution streak" /></a>
 
-<br /><br />
+</div>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=johannessitorus&bg_color=101010&color=A3A3A3&line=FAFAFA&point=FFFFFF&area=true&area_color=404040&hide_border=true" width="100%" alt="GitHub activity graph" />
+#### Contribution energy flow
+
+<div align="center">
+
+<img alt="Animated GitHub contribution energy flow" src="https://raw.githubusercontent.com/johannessitorus/johannessitorus/output/contribution-energy-flow.svg" width="100%" />
+
+[View contribution history →](https://github.com/johannessitorus#year-list-container)
 
 </div>
 
@@ -174,11 +182,8 @@ I'm always interested in learning, collaboration, and opportunities to build use
 
 <div align="center">
 
-<a href="https://johannessitorus.vercel.app/"><img src="https://img.shields.io/badge/Explore%20My%20Portfolio-101010?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore portfolio" /></a>
+<a href="https://johannessitorus.pages.dev/"><img src="https://img.shields.io/badge/Explore%20My%20Portfolio-101010?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Explore portfolio" /></a>
 <a href="https://www.linkedin.com/in/johannes-christian-pratama-sitorus-861986310/"><img src="https://img.shields.io/badge/Let's%20Connect-242424?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 
-<br /><br />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:404040,50:242424,100:101010&height=100&section=footer" width="100%" alt="Footer decoration" />
 
 </div>
